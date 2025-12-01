@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Rise of Wastewater Reuse</title>
+
+  <style>
+    /* ====== Base Styles ====== */
+    body {
+      font-family: 'Georgia', serif;
+      color: #0a1d2e;
+      margin: 0;
+      padding: 0;
+      background-color: #eaf9fa;
+      overflow-x: hidden;
+      line-height: 1.8;
+    }
+
+    section {
+      padding: 80px 15%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* ====== Hero Section ====== */
+    #title-section {
+      position: relative;
+      height: 100vh;
+      background: linear-gradient(
+        to bottom,
+        rgba(0, 68, 102, 0.8),
+        rgba(0, 153, 153, 0.7)
+      ),
+      url('bottled-water-112.jpg') no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      animation: fadeIn 2s ease;
+    }
+
+    #title-section h2 {
+      font-size: 4rem;
+      margin-bottom: 0.4em;
+      letter-spacing: 1.2px;
+      color: #ffffff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    #title-section h4 {
+      font-size: 1.7rem;
+      font-weight: 400;
+      margin-bottom: 1em;
+      color: #d7f9ff;
+    }
+
+    .byline {
+      font-size: 1.3rem;
+      font-style: italic;
+      color: #c8e9f0;
+      margin-top: 10px;
+    }
+
+    /* ====== Content Styling ====== */
+    p {
+      font-size: 1.5rem;
+      color: #09263d;
+      margin-bottom: 2em;
+    }
+
+    a {
+      color: #0077b6;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: #00b4d8;
+    }
+
+    /* ====== Section Backgrounds ====== */
+    #introduction {
+      background: linear-gradient(135deg, #e0f7fa, #c8e9f0);
+    }
+
+    #solutions {
+      background: linear-gradient(135deg, #f0ffff, #d7f9ff);
+    }
+
+    #conclusion {
+      background: linear-gradient(135deg, #d0f0f7, #b2ebf2);
+    }
+
+    /* ====== Images ====== */
+    img {
+      display: block;
+      margin: 50px auto;
+      max-width: 90%;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 1.5s ease;
+    }
+
+    /* ====== Animations ====== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 1.2s ease;
+    }
+
+    .reveal.active,
+    img.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 900px) {
+      section {
+        padding: 60px 8%;
+      }
+      #title-section h2 {
+        font-size: 2.6rem;
+      }
+      #title-section h4 {
+        font-size: 1.3rem;
+      }
+      p {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ====== Section 1: Hero Title Section ====== -->
+  <section id="title-section">
+    <div class="title">
+      <h2>The Rise of Wastewater Reuse</h2>
+      <h4>The threat of water scarcity is upon us, but through wastewater reclamation can we fight it?</h4>
+      <p class="byline">By Sydney Johnson and Arthur Mansavage</p>
+    </div>
+  </section>
+
+  <!-- ====== Section 2: Introduction ====== -->
+  <section id="introduction">
+    <p class="reveal">Throughout the United States, water scarcity has continued to be one of the most pressing issues arising from climate change in the 21st century. Reservoirs are receding, drought lengths are increasing, and reliable water sources are straining due to population growth. Water scarcity jeapordizes public health, as it threatens food security and hinders agriculture. As traditional supplies dwindle, cities are being forced to confront an uncomfortable question: how do you secure enough water for the future?</p>
+  </section>
+
+  <div class="flourish-embed flourish-chart" data-src="visualisation/26062105">
+    <script src="https://public.flourish.studio/resources/embed.js"></script>
+    <noscript><img src="https://public.flourish.studio/visualisation/26062105/thumbnail" width="40%" alt="chart visualization" /></noscript>
+  </div>
+
+  <!-- ====== Section 3: Solutions ====== -->
+  <section id="solutions">
+    <p class="reveal">Amongst this uncertainty, a look towards innovation emerges, and it is there that the reuse of water once meant to drain away shines. Wastewater reuse is the process of recycling and treating wastewater for beneficial purposes. As droughts become stronger and more common, freshwater reserves are declining, and some cities are turning to their own wastewater as a possible solution to increasing water scarcity.</p>
+
+    <p class="reveal">According to the 
+      <a href="https://www.unwater.org/water-facts/water-scarcity">United Nations</a>, more than two billion people globally live under high water stress, and by 2030, demand for freshwater could overtake supply by 40 percent. The U.S. isn’t immune. From the shrinking 
+      <a href="https://www.projectcensored.org/water-scarcity-threat-climate-change/">Colorado River Basin</a> to overdrawn aquifers in California and Arizona, entire regions are realizing that conservation alone won’t be enough. Engineers and city planners are now embracing an approach once reserved for desert nations like Israel or Singapore, turning wastewater into a renewable resource.
+    </p>
+
+    <p class="reveal">At the <a href="https://sanitation.lacity.gov/san/faces/home/portal/s-lsh-wwd/s-lsh-wwd-cw/s-lsh-wwd-cw-p/s-lsh-wwd-cw-p-dctwrp">Donald C Tillman Water Reclamation Plant</a> in Los Angeles, they treat up to 80 million gallons of wastewater daily, recycling it for irrigation, landscape maintenance, industrial use, and even the <a href="https://thejapanesegarden.com/">Garden next door.</a> The garden’s lakes and streams, which are fed entirely by reclaimed water, stand as a public reminder of what reuse can look like when science and sustainability align.</p>
+
+    <img src="AW-Reuse-Recycling-map-CA-230203-01a-1084px.png" alt="California Water Reuse Map" class="reveal">
+
+    <p class="reveal">Eduardo Perez, the plant’s assistant manager, describes the process as both intricate and essential. “Because Los Angeles has a large population, our city demands lots of water,” he said. “With recycled water, we can offset a small portion of that imported water, but more needs to be done.” Perez and his team are overseeing a $1.5 billion modernization plan that includes an advanced water purification facility scheduled for completion in 2028, in partnership with the Los Angeles Department of Water and Power.</p>
+
+    <p class="reveal">Across the country, similar efforts are in place in various cities. The <a href="https://www.epa.gov/waterreuse/basic-information-about-water-reuse">Groundwater Replenishment System</a> in Orange County, California, the largest water purification system of its kind, produces 130 million gallons of potable water a day, enough for nearly one million residents.</p>
+
+    <img src="water_reuse_v6.jpg" alt="Water Reuse Diagram" class="reveal">
+
+    <p class="reveal">While reclaimed water currently accounts for less than 10 percent of the U.S. water supply, the results are already visible. In Los Angeles County, recycled water offsets tens of billions of gallons of imported freshwater annually. According to the <a href="https://www.eesi.org/articles/view/how-water-reuse-can-address-scarcity">Environmental Study Institute (EESI)</a>, this reuse can also cut energy consumption and emissions, since less water needs to be pumped over long distances. Expanding reuse programs could advance both climate and sustainability goals simultaneously.</p>
+  </section>
+
+  <!-- ====== Section 4: Conclusion ====== -->
+  <section id="conclusion">
+    <p class="reveal">Still, there are some challenges. Infrastructure investments are costly, and treatment standards vary across states. Many facilities produce water safe enough for irrigation and industry but not yet for drinking. Bridging that gap will depend on funding, technology, and policy alignment. Perez emphasizes the need for “stakeholder support,” noting that even the most advanced plants can’t operate without sustained public and political backing. As climate pressures only become worse, more communities will face the same choice Los Angeles has already made: adapt, or run dry.</p>
+  </section>
+
+  <script>
+    // Reveal animation on scroll
+    const reveals = document.querySelectorAll(".reveal, img");
+    window.addEventListener("scroll", () => {
+      const windowHeight = window.innerHeight;
+      const revealPoint = 100;
+      reveals.forEach((el) => {
+        const top = el.getBoundingClientRect().top;
+        if (top < windowHeight - revealPoint) {
+          el.classList.add("active");
+        }
+      });
+    });
+  </script>
+</body>
+</html>

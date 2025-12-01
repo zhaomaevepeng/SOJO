@@ -1,0 +1,13 @@
+h2 { font-family: "Big Caslon"; font-size: 40px; font-style: normal; font-variant: normal; font-weight: 700; line-height: 44px; } h3 { font-family: "Goudy Old Style", Garamond, "Big Caslon", "Times New Roman", serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 700; line-height: 15.4px; } p { font-family: "Goudy Old Style", Garamond, "Big Caslon", "Times New Roman", serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; line-height: 20px; } blockquote { font-family: "Goudy Old Style", Garamond, "Big Caslon", "Times New Roman", serif; font-size: 21px; font-style: normal; font-variant: normal; font-weight: 400; line-height: 30px; } pre { font-family: "Goudy Old Style", Garamond, "Big Caslon", "Times New Roman", serif; font-size: 13px; font-style: normal; font-variant: normal; font-weight: 400; line-height: 18.5714px; }
+
+h2 { font-family: "Big Caslon"; font-size: 40px; font-style: normal; font-variant: normal; font-weight: 700; line-height: 44px; } h3 { font-family: "Goudy Old Style", Garamond, "Big Caslon", "Times New Roman", serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 700; line-height: 15.4px; } p { font-family: "Big Caslon"; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; line-height: 20px; } blockquote { font-family: "Goudy Old Style", Garamond, "Big Caslon", "Times New Roman", serif; font-size: 21px; font-style: normal; font-variant: normal; font-weight: 400; line-height: 30px; } pre { font-family: "Goudy Old Style", Garamond, "Big Caslon", "Times New Roman", serif; font-size: 13px; font-style: normal; font-variant: normal; font-weight: 400; line-height: 18.5714px; }
+
+h2 {color: rgb(0, 0, 0); font-size: 50 px;}
+h2 {text-align: center;}
+
+h4 { font-family: 'Times New Roman', Times, serif;}
+h4 {color: rgb(0, 0, 0); font-size: 30 px;}
+h4 {text-align: center;}
+.byline { color:rgb(0, 0, 0); font-size: 70 px;text-align: center;}
+body {font-family: 'Times New Roman', Times, serif; font-size: 40px;}
+img {align-items: center;}
